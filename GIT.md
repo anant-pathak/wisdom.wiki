@@ -157,6 +157,10 @@ Deleting the .orig files
 cd /your/repo/directory 
 find . -name '*.orig' -delete   
 
+## More external resources: 
+1. https://github.com/manojmahapatra/git-tips
+1. https://education.github.com/git-cheat-sheet-education.pdf 
+
 
 
  
