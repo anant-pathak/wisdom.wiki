@@ -20,7 +20,9 @@ GIT Commands
 
 ## Cloning in GIT: 
 Go to the respective local computer directory where you wish to clone the Git repository & do: 
+
 `$ git clone dir_URL`  
+
 **If there is a submodule(link to another Git repo inside of a Git repo) present in the Repo which needs to be cloned as well** 
 Recursive:  
 `git clone --recursive https://github.com/abcd/abcd_Android.git`
