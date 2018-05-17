@@ -1,6 +1,6 @@
 GIT Commands
 
-##SETTING UP GIT: 
+#### SETTING UP GIT: 
 git config --global user.name  "ABCD"  
 
 Git config --global user.email abcd@abcd.com
@@ -11,13 +11,18 @@ Git remote add origin https://github.com/try-git/try_git.git  //create a link to
 
 Git remote rm origin //will remove the remote line 
 
-/************************************/ 
 
-How to know which all configuration has been set? 
+
+#### How to know which all configuration has been set? 
 
 git config --list --show-origin 
 
-/*************************************/ 
+#### Cloning in GIT: 
+Go to the respective local computer directory where you wish to clone the Git repository & do: 
+$ git clone dir_URL  
+**If there is a submodule(link to another Git repo inside of a Git repo) present in the Repo which needs to be cloned as well** 
+Recursive:  
+git clone --recursive https://github.com/abcd/abcd_Android.git
 
 If the password of GIT changes how to reset in command line:  
 
