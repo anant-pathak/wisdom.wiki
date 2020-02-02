@@ -62,6 +62,8 @@ The local branch name is 'master' by default
 
 ## Creating a new branch:
 
+`Git branch -a` //would display all branched in your repo, along with which branch you are at and which remote the HEAD is at.
+
 `Git branch name` //name is the new branch that we want to create  
 
 `Git branch`  // it displays all the branches  
