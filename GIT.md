@@ -122,6 +122,7 @@ __*Removing untracked files & derectories*__ :
 ## REMOVING **STAGED** ITEMS  &  Adding left out items to stage[perform them before PUSH]: 
 
 `Git reset --soft HEAD^`  //will put HEAD on one previous commit and put all the changes to STAGE area . 
+(In case changes were already pushed to remote, you'd have to use: Git pull -> Git mergetool -> Git commit -> git push) 
 
 `Git reset HEAD <FILE_NAME>` //will unstage files  
 
