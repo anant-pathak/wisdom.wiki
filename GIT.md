@@ -128,7 +128,7 @@ __*Removing untracked files & derectories*__ :
 
 `Git reset --hard HEAD^` //will put HEAD on one previous commit and remove all changes. 
 
-`Git reset --hard <SHA of the desired commit>` //In case you want to revert back to a commit you deleted through the above command, this will put HEAD the commit mentioned. 
+`Git reset --hard <SHA of the desired commit>` //In case you want to revert back to a commit you deleted through the above command, this will put HEAD to the commit<SHA> mentioned. You might have to do: `git push --force` after that since your branch would have become out of sync with the remote, you can check that by doing `git status`. 
 
 
 `Git commit --amend -m "Message"`  //will update the stage area with the newly added files. //probably 
