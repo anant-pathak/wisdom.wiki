@@ -128,6 +128,9 @@ __*Removing untracked files & derectories*__ :
 
 `Git reset --hard HEAD^` //will put HEAD on one previous commit and remove all changes. 
 
+`Git reset --hard <SHA of the desired commit>` //In case you want to revert back to a commit you deleted through the above command, this will put HEAD the commit mentioned. 
+
+
 `Git commit --amend -m "Message"`  //will update the stage area with the newly added files. //probably 
 
 ## MERGING WITH THE DEVELOP BRANCH: 
