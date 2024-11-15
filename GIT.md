@@ -198,19 +198,76 @@ Rename "pick" to "squash" for all except the first.
 * `git branch xxx HEAD`
 * `git checkout xxx`
 * `git stash pop`
-> See Stashes:
+
+See Stashes:
+
 `git stash list`
 `git stash show`  // files affected
 `git stash show -p` // changes in the most recent stash
 `git stash show -p 0` // changes in just the named shash 0
 
+## GIT cherry-pick
+* Go to the new branch,
+
+* Do: `git cherry-pick -x #Commit`  // -x would preserve some context in git log of where this cherry pick happened etc.
+
+## Git create a successful patch:
+
+`git diff commit_old commit_new > or >> workaround.patch`
+ 
+to apply; be in the repo where patch is applicable
+
+`git apply --ignore-whitespace /path_to_patch/workaround.patch`
+
+## Git lfs:
+When there is a very large file > 200Mbs, git will show an error.
+
+You have to create a .gitattributes file in the root of your repo.
+
+do: `git lfs track "myfolder/**"` , it shall be added to that .gitattributes file.
+ 
+`git lfs ls-files`   // will show files being tracked.
+
+`git lfs ls-files --all` // Will show a lot of files some with * some with - . What does that tell?
+ 
+Usually Git lfs stores pointers to files, saved on an lfs server. How do you get files from the server to your local machine?
+
+`git lfs prune`
+
+`git lfs fetch`  // Would download files into .git/lfs/objects.
+
+`git lfs checkout` //would replace pointers to remote objects with actual objects you downloaded.
+ 
+When you start tracking binary files with git lfs, online their symbol changes from BIN to Git lfs.
+ 
+### How to fix a mistake in which you have pushed a large file, before starting to track? 
+
+`git lfs migrate import --no-rewrite --include="path/to/your/file"`
+
+Or better: Create a new branch -> delete THE file and make a commit of it. -> In the next commit re-add it & start to track it. -> Merge those 2 commits into main. 
+
+## GIT Edit file permissions:
+
+View file permissions:
+
+`git ls-files -s <file>`
+
+It will show 100755 which mean 755 (RWX_R-X_R-X)
+
 ## MISC. COMMANDS: 
 
 `Git diff` //show unstaged differences since last commit 
 
-Deleting the .orig files 
+### Deleting the .orig files 
 cd /your/repo/directory 
-find . -name '*.orig' -delete   
+find . -name '*.orig' -delete
+
+### Deleting/Replacing files  
+
+Git add * // That's it, no need to remove/delete the files.
+
+### Git Restore files from main:
+`git checkout main -- filenAndPath`
 
 ## More external resources: 
 1. https://github.com/manojmahapatra/git-tips
