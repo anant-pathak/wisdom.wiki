@@ -158,6 +158,52 @@ https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/merge-
 
 `Git merge --no-commit <mergeBranch> `
 
+## Git Rebase
+`Git checkout main`
+
+`Git fetch --prune`
+
+`Git pull`
+
+`Git checkout <branch>`
+
+`Git rebase -i main`
+
+Edit all commits  except the first, by default pick means it will pick those individual commits and rebase each of them on the main. Therefore,
+Rename "pick" to "squash" for all except the first.
+
+`Git push --force`
+
+
+> ### Issue during GIT Rebase:
+* Issue of a bad commit in between:
+
+  Just drop that commit during the interactive rebase. By prefixing "drop"
+* When wanting to edit a commit in between commits in scope.
+
+  Squash or pick rest of the commits. But edit - prefix the commit concerned.
+  Make changes within files, save and do
+
+  `git add Filename`
+
+  `git status`
+
+  `Git commit --amend`
+
+  For aborting: `git rebase --abort`
+
+## GIT Stash:
+* make changes
+* `git stash save`
+* `git branch xxx HEAD`
+* `git checkout xxx`
+* `git stash pop`
+> See Stashes:
+`git stash list`
+`git stash show`  // files affected
+`git stash show -p` // changes in the most recent stash
+`git stash show -p 0` // changes in just the named shash 0
+
 ## MISC. COMMANDS: 
 
 `Git diff` //show unstaged differences since last commit 
@@ -170,6 +216,3 @@ find . -name '*.orig' -delete
 1. https://github.com/manojmahapatra/git-tips
 1. https://education.github.com/git-cheat-sheet-education.pdf 
 
-
-
- 
