@@ -1,3 +1,3 @@
 Welcome to the wisdom wiki!
 
-[[Home]] | [[GIT]] 
+[[Home]] | [[GIT]] | [[MODERN CPP]]
